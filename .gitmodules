@@ -1,0 +1,6 @@
+[submodule "ZBM-MG24"]
+	path = ZBM-MG24
+	url = https://github.com/Besisglas/ZBM-MG24.git
+[submodule "ZBM-MG21"]
+	path = ZBM-MG21
+	url = https://github.com/Besisglas/ZBM-MG21.git
